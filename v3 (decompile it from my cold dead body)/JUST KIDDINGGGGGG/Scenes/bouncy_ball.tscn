@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cqacpa3tatypr"]
+
+[ext_resource type="Script" uid="uid://dyvrngqo0hko2" path="res://Post-Claude/Scripts/BouncyBall.gd" id="1_t1hsi"]
+
+[node name="BouncyBall" type="Node2D"]
+script = ExtResource("1_t1hsi")

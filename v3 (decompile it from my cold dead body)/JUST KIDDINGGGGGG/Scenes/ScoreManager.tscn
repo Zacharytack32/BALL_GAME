@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8malsme3fqao"]
+
+[ext_resource type="Script" uid="uid://cvx6in8ww4q6r" path="res://Scripts/ScoreManager.gd" id="1_ifg8q"]
+
+[node name="ScoreManager" type="Node"]
+script = ExtResource("1_ifg8q")

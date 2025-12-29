@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://c7fy5yw78xioa"]
+
+[ext_resource type="Script" uid="uid://dd2bxhlnr3im" path="res://Post-Claude/Scripts/GameSceneSetup.gd" id="1_gpuue"]
+[ext_resource type="PackedScene" uid="uid://c8malsme3fqao" path="res://Post-Claude/Scenes/ScoreManager.tscn" id="2_gpuue"]
+
+[node name="GameSceneSetup" type="Node2D"]
+script = ExtResource("1_gpuue")
+
+[node name="ScoreManager" parent="." instance=ExtResource("2_gpuue")]
