@@ -1,0 +1,1 @@
+Make new project in Godot and set keybinds to the ones seen after the ## HANDLE INPUTS ## comment about 45 lines in. Press F5 and ball.
